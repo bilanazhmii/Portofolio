@@ -32,7 +32,7 @@ export const metadata: Metadata = {
       url: '/irga-profile.jpg',
       width: 460,
       height: 460,
-      alt: 'Portrait of Irga Andreansyah Setiawan',
+      alt: 'BilaNiumN1 identity image — a red rose held in warm evening light',
     }],
   },
   twitter: {

@@ -407,7 +407,7 @@ export default function Home() {
               <div className="lanyard" />
               <div className="identity-top"><span><i /> IRGA / 17</span><span>SOMNIUM ID · 2026</span></div>
               <div className="identity-portrait">
-                <Image className="identity-photo" src="/irga-profile.jpg" alt="Portrait of Irga Andreansyah Setiawan" width={460} height={460} sizes="(max-width: 520px) 76vw, 318px" priority />
+                <Image className="identity-photo" src="/irga-profile.jpg" alt="A red rose held in warm evening light" width={460} height={460} sizes="(max-width: 520px) 76vw, 318px" priority />
                 <span className="identity-portrait-index">01 / STUDENT BUILDER</span>
               </div>
               <div className="identity-bottom">
